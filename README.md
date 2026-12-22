@@ -18,6 +18,9 @@ Certified in Power BI and Generative AI with AWS. Currently studying for the Mic
 
 ### Projects here
 
+**[Ask-Your-Warehouse](https://github.com/Rohith52/ask-your-warehouse)**
+Ask a warehouse questions in plain English and see the SQL behind the answer. Metrics are defined once in a semantic layer, so revenue means the same thing in every answer, and every query passes read-only guardrails before it runs. DuckDB, Python, Streamlit, with sample data and tests included.
+
 **[Multimodal RAG Intelligence Engine](https://github.com/Rohith52/multimodal-rag-intelligence-engine)**
 Chat with multiple PDFs at once. Answers come with the source file and page number, so you can check them instead of just trusting the model. Built with LangChain, ChromaDB, Hugging Face embeddings, and Streamlit.
 
